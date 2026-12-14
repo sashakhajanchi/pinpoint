@@ -207,7 +207,7 @@ function go(n){const was=S[i].k;if(was==='b'&&n>i)INV[U]=2;i=n;render();if(PH())
 cardsEl.addEventListener('click',e=>{const P=DATA[U].P,v=e.target.closest('[data-v]'),o=e.target.closest('[data-o]');
  if(o&&S[i].k==='g'){const p=P[o.dataset.o];p.have=p.have?0:1;if(!p.st)p.st='Find similar';render()}
  if(v){const k=v.dataset.v;mine[k]=!mine[k];render()}});
-const rv=document.getElementById('rv'),openR=()=>{rv.classList.add('on');try{history.replaceState(null,'','#resume')}catch(e){}},closeR=()=>{rv.classList.remove('on');try{history.replaceState(null,'',location.pathname)}catch(e){}};
+const rv=document.getElementById('rv'),openR=()=>{rv.classList.add('on');try{history.replaceState(null,'',location.pathname+location.search+'#resume')}catch(e){}},closeR=()=>{rv.classList.remove('on');try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}};
 document.getElementById('rb').onclick=openR;document.getElementById('rx').onclick=closeR;rv.addEventListener('click',e=>{if(e.target===rv)closeR()});
 body.addEventListener('click',e=>{const jg=e.target.closest('[data-go]');if(jg){const n=S.findIndex(x=>x.id===jg.dataset.go);if(n>=0){if(n>BI())INV[U]=2;go(n)}return}if(e.target.closest('.rl'))openR();if(e.target.closest('.tryb'))openUp()});
 addEventListener('hashchange',()=>{if(location.hash==='#resume')rv.classList.add('on')});

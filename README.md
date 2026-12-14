@@ -4,6 +4,7 @@ An interactive Pinterest concept by Sasha Khajanchi. Visitors explore sample boa
 
 ## Site files
 
+- `index.html` is the root entry page and uses assets in `docs/`.
 - `docs/index.html` contains the page, sharing metadata and résumé dialog.
 - `docs/styles.css` controls layout, responsive styles and animations.
 - `docs/app.js` contains the sample data, walkthrough and voting logic.
@@ -11,12 +12,12 @@ An interactive Pinterest concept by Sasha Khajanchi. Visitors explore sample boa
 
 ## Preview
 
-Open docs/index.html in a browser. Inter Tight loads from Google Fonts.
+Open index.html in a browser. Inter Tight loads from Google Fonts.
 
 ## GitHub Pages
 
-Push main to GitHub. In Settings → Pages, choose Deploy from a branch, select main and /docs, then save. Subsequent pushes to main update the site.
+Push main to GitHub. In Settings → Pages, choose Deploy from a branch, select main and / (root), then save. The /docs folder is also a valid publishing source. Subsequent pushes to main update the site.
 
 Expected URL https://sashakhajanchi.github.io/pinpoint/
 
-If Pages publishes from the repository root, index.html forwards visitors to docs/.
+Both entry pages show the full site directly. When editing page markup, update both index.html files and retain the base tag in the root entry.
