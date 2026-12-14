@@ -18,3 +18,5 @@ Open docs/index.html in a browser. Inter Tight loads from Google Fonts.
 Push main to GitHub. In Settings → Pages, choose Deploy from a branch, select main and /docs, then save. Subsequent pushes to main update the site.
 
 Expected URL https://sashakhajanchi.github.io/pinpoint/
+
+If Pages publishes from the repository root, index.html forwards visitors to docs/.
